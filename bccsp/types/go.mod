@@ -1,6 +1,6 @@
 module github.com/IBM/idemix/bccsp/types
 
-go 1.19
+go 1.24.0
 
 require github.com/IBM/mathlib v0.0.3-0.20231011094432-44ee0eb539da
 
@@ -12,7 +12,7 @@ require (
 	github.com/kilic/bls12-381 v0.1.0 // indirect
 	github.com/mmcloughlin/addchain v0.4.0 // indirect
 	github.com/pkg/errors v0.8.1 // indirect
-	golang.org/x/crypto v0.10.0 // indirect
-	golang.org/x/sys v0.9.0 // indirect
+	golang.org/x/crypto v0.45.0 // indirect
+	golang.org/x/sys v0.38.0 // indirect
 	rsc.io/tmplfunc v0.0.3 // indirect
 )
